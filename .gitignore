@@ -1,0 +1,39 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# IDE
+.idea/
+.vscode/
+
+# Packaging
+*.egg-info/
+dist/
+build/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User-specific configuration
+config.json
+
+# Guitar Pro working copies / backup outputs
+*.gp5.bak
+*.gp4.bak
+*.gp3.bak
+*_modified.gp5
+*_modified.gp4
+*_modified.gp3
+*-velocity.gp5
+*-velocity.gp4
+*-velocity.gp3
