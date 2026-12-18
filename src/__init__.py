@@ -1,0 +1,1 @@
+"""Shared application modules for the Guitar Pro velocity tool."""
